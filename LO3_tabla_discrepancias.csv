@@ -1,0 +1,9 @@
+Bloque,Parámetro,Paper (redondeado),Numérico (Python),Fuente principal de discrepancia,Error Abs.,Error Rel. (%)
+P6 (Sinusoidal),Primer pico t_pico (s),0.1389,0.1388880555472221,Discretización de malla + redondeo (4 dec.),1.1944452777884473e-05,0.008600057600938437
+P6 (Sinusoidal),Holgura frente a topes (mm),3.0,3.000000001480471,Discretización de malla (pico discreto),1.4804708570181901e-09,4.934902854291974e-08
+M3 (Superposición),Amplitud resultante R (mm),10.77,10.770329613872766,Redondeo manual a 2 dec. (vs. IEEE 754),0.0003296138727666431,0.0030603879786750693
+M3 (Superposición),Fase resultante alpha (rad),0.3805,0.3805063771123649,Redondeo manual a 4 dec. (vs. IEEE 754),6.37711236489702e-06,0.001675954135983859
+M3 (Superposición),Margen libre frente a topes (mm),4.23,4.229670386127234,Redondeo manual a 2 dec.,0.0003296138727666431,0.007792897381501252
+P7 (Vectores 3D),Módulo fuerza GRF ||F|| (N),1951.92,1951.9221295943134,Redondeo manual a 2 dec. (vs. IEEE 754),0.0021295943133736728,0.00010910242171475799
+P7 (Vectores 3D),Componente axial F_axial (N),1938.79,1938.786687990238,Redondeo manual a 2 dec. (vs. IEEE 754),0.0033120097618848376,0.00017082899229714092
+P7 (Vectores 3D),Componente transversal F_trans (N),226.04,226.0667566712172,Redondeo manual a 2 dec. (vs. IEEE 754),0.026756671217214034,0.011835738969851241
